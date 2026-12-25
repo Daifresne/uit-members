@@ -2,6 +2,8 @@
 
 `该名单只包含大三还留在社团的成员名单，简介可以多些一些，联系方式可以是邮箱、QQ、电话等。`
 
+> 🧾 **名单接力**：[MrLoong/members](https://github.com/MrLoong/members) → [ArtemisTeam/members](https://github.com/ArtemisTeam/members) → [lixworth/uit-members](https://github.com/lixworth/uit-members) → **[Daifresne/uit-members](https://github.com/Daifresne/uit-members)**
+
 ## 2007届
 
 |   姓名   |   简介    |   联系方式   |
