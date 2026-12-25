@@ -74,8 +74,8 @@
 <thead>
 <tr>
 <th align="left" width="88">姓名</th>
-<th align="left">简介</th>
-<th align="left" width="36%">联系方式</th>
+<th align="left" width="448">简介</th>
+<th align="left" width="301">联系方式</th>
 </tr>
 </thead>
 <tbody>
@@ -95,8 +95,8 @@
 <thead>
 <tr>
 <th align="left" width="88">姓名</th>
-<th align="left">简介</th>
-<th align="left" width="36%">联系方式</th>
+<th align="left" width="448">简介</th>
+<th align="left" width="301">联系方式</th>
 </tr>
 </thead>
 <tbody>
@@ -120,8 +120,8 @@
 <thead>
 <tr>
 <th align="left" width="88">姓名</th>
-<th align="left">简介</th>
-<th align="left" width="36%">联系方式</th>
+<th align="left" width="448">简介</th>
+<th align="left" width="301">联系方式</th>
 </tr>
 </thead>
 <tbody>
@@ -148,8 +148,8 @@
 <thead>
 <tr>
 <th align="left" width="88">姓名</th>
-<th align="left">简介</th>
-<th align="left" width="36%">联系方式</th>
+<th align="left" width="448">简介</th>
+<th align="left" width="301">联系方式</th>
 </tr>
 </thead>
 <tbody>
@@ -173,8 +173,8 @@
 <thead>
 <tr>
 <th align="left" width="88">姓名</th>
-<th align="left">简介</th>
-<th align="left" width="36%">联系方式</th>
+<th align="left" width="448">简介</th>
+<th align="left" width="301">联系方式</th>
 </tr>
 </thead>
 <tbody>
@@ -204,8 +204,8 @@
 <thead>
 <tr>
 <th align="left" width="88">姓名</th>
-<th align="left">简介</th>
-<th align="left" width="36%">联系方式</th>
+<th align="left" width="448">简介</th>
+<th align="left" width="301">联系方式</th>
 </tr>
 </thead>
 <tbody>
